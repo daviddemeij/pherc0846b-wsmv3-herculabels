@@ -1,0 +1,119 @@
+{
+ "overview_png": "overview.png",
+ "overview_step_canvas_px": 4,
+ "zones": [
+  {
+   "layers": {
+    "ct": "zone_01_ct.png",
+    "ink": "zone_01_ink.png",
+    "vouched_blank": "zone_01_blank.png",
+    "depths": {
+     "-6": "zone_01_ct_d-6.png",
+     "-4": "zone_01_ct_d-4.png",
+     "-2": "zone_01_ct_d-2.png",
+     "+0": "zone_01_ct_d+0.png",
+     "+2": "zone_01_ct_d+2.png",
+     "+4": "zone_01_ct_d+4.png",
+     "+6": "zone_01_ct_d+6.png"
+    }
+   },
+   "shape": [
+    1670,
+    1232
+   ],
+   "box_canvas_yx": [
+    404,
+    68,
+    5412,
+    3764
+   ],
+   "step_canvas_px": 3,
+   "ct_level": 1,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 112.41132354736328,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 108.8016586303711,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 116.40641784667969,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 129.6992645263672,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 128.0623779296875,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 121.77278900146484,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 119.22822570800781,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 188999,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 1583046,
+   "cut_png": "zone_01_cut.png",
+   "cut_axis": "x",
+   "cut_at_voxel_zyx": [
+    6230,
+    3413,
+    2448
+   ],
+   "cut_through_canvas_yx": [
+    2052,
+    3269
+   ],
+   "rows_cols": [
+    "z",
+    "y"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9934148175991441,
+   "yellow": "+normal of the surface (offset > 0)"
+  }
+ ],
+ "depth_level": 0,
+ "zone": "pherc0846b_wsmv3_hand",
+ "canvas": "pherc0846b-koenders-b03-wsmv3",
+ "scroll": "PHerc0846B",
+ "mirrored_for_display": false,
+ "flipped_top_bottom_for_display": false,
+ "ink_px": 1583046,
+ "vouched_px": 1583046,
+ "seconds": 92.8
+}

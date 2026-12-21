@@ -1,0 +1,1342 @@
+[
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Μ",
+    "certainty": "sure",
+    "box_yx": [
+      511,
+      424,
+      867,
+      1059
+    ],
+    "line": 1,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ε",
+    "certainty": "sure",
+    "box_yx": [
+      473,
+      993,
+      865,
+      1397
+    ],
+    "line": 1,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      433,
+      1343,
+      842,
+      1656
+    ],
+    "line": 1,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ε",
+    "certainty": "sure",
+    "box_yx": [
+      475,
+      1663,
+      902,
+      1959
+    ],
+    "line": 1,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      498,
+      1992,
+      926,
+      2318
+    ],
+    "line": 1,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Λ",
+    "certainty": "sure",
+    "box_yx": [
+      991,
+      294,
+      1366,
+      660
+    ],
+    "line": 2,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      1011,
+      679,
+      1403,
+      1035
+    ],
+    "line": 2,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Π",
+    "certainty": "sure",
+    "box_yx": [
+      1029,
+      1034,
+      1456,
+      1477
+    ],
+    "line": 2,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      1034,
+      1489,
+      1471,
+      1857
+    ],
+    "line": 2,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν",
+    "certainty": "sure",
+    "box_yx": [
+      1050,
+      1858,
+      1485,
+      2254
+    ],
+    "line": 2,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Τ",
+    "certainty": "sure",
+    "box_yx": [
+      1070,
+      2262,
+      1495,
+      2571
+    ],
+    "line": 2,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      1112,
+      2574,
+      1536,
+      2956
+    ],
+    "line": 2,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Λ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      1020,
+      2959,
+      1485,
+      3275
+    ],
+    "line": 2,
+    "position_in_line": 8,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      1197,
+      3275,
+      1535,
+      3671
+    ],
+    "line": 2,
+    "position_in_line": 9,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      1602,
+      84,
+      1906,
+      476
+    ],
+    "line": 3,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ι",
+    "certainty": "sure",
+    "box_yx": [
+      1516,
+      540,
+      1967,
+      712
+    ],
+    "line": 3,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ",
+    "certainty": "sure",
+    "box_yx": [
+      1562,
+      724,
+      1942,
+      1049
+    ],
+    "line": 3,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      1577,
+      1040,
+      1943,
+      1401
+    ],
+    "line": 3,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ε",
+    "certainty": "sure",
+    "box_yx": [
+      1581,
+      1311,
+      1954,
+      1646
+    ],
+    "line": 3,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ",
+    "certainty": "sure",
+    "box_yx": [
+      1574,
+      1656,
+      1996,
+      1971
+    ],
+    "line": 3,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Τ",
+    "certainty": "sure",
+    "box_yx": [
+      1597,
+      1971,
+      2007,
+      2281
+    ],
+    "line": 3,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ι",
+    "certainty": "sure",
+    "box_yx": [
+      1624,
+      2312,
+      1992,
+      2531
+    ],
+    "line": 3,
+    "position_in_line": 8,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν",
+    "certainty": "sure",
+    "box_yx": [
+      1648,
+      2530,
+      2052,
+      2955
+    ],
+    "line": 3,
+    "position_in_line": 9,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Δ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      1802,
+      3011,
+      2134,
+      3346
+    ],
+    "line": 3,
+    "position_in_line": 10,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      1791,
+      3393,
+      2139,
+      3736
+    ],
+    "line": 3,
+    "position_in_line": 11,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Κ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2093,
+      236,
+      2497,
+      605
+    ],
+    "line": 4,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Η",
+    "certainty": "sure",
+    "box_yx": [
+      2096,
+      547,
+      2497,
+      896
+    ],
+    "line": 4,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2116,
+      1002,
+      2566,
+      1342
+    ],
+    "line": 4,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Υ",
+    "certainty": "sure",
+    "box_yx": [
+      2216,
+      1352,
+      2619,
+      1682
+    ],
+    "line": 4,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Μ",
+    "certainty": "sure",
+    "box_yx": [
+      2235,
+      1721,
+      2618,
+      2213
+    ],
+    "line": 4,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ω",
+    "certainty": "sure",
+    "box_yx": [
+      2271,
+      2228,
+      2642,
+      2813
+    ],
+    "line": 4,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2268,
+      2798,
+      2652,
+      3221
+    ],
+    "line": 4,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ο̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2702,
+      484,
+      3077,
+      777
+    ],
+    "line": 5,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Υ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2776,
+      747,
+      3156,
+      1039
+    ],
+    "line": 5,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Δ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2784,
+      1010,
+      3121,
+      1278
+    ],
+    "line": 5,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ε̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2747,
+      1363,
+      3123,
+      1662
+    ],
+    "line": 5,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν",
+    "certainty": "sure",
+    "box_yx": [
+      2825,
+      1659,
+      3198,
+      2077
+    ],
+    "line": 5,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Τ",
+    "certainty": "sure",
+    "box_yx": [
+      2826,
+      2077,
+      3208,
+      2382
+    ],
+    "line": 5,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      2836,
+      2380,
+      3208,
+      2723
+    ],
+    "line": 5,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      2827,
+      2726,
+      3187,
+      3008
+    ],
+    "line": 5,
+    "position_in_line": 8,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ι̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      3269,
+      287,
+      3671,
+      437
+    ],
+    "line": 6,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "Vincent Lemonnier (verified by David de Meij)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Independently verifies Vincent Lemonnier's Substack reading (row 6; status=possible, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Β",
+    "certainty": "sure",
+    "box_yx": [
+      3247,
+      464,
+      3728,
+      744
+    ],
+    "line": 6,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "Vincent Lemonnier (verified by David de Meij)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Independently verifies Vincent Lemonnier's Substack reading (row 6; status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      3417,
+      804,
+      3754,
+      1130
+    ],
+    "line": 6,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "Vincent Lemonnier (verified by David de Meij)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Independently verifies Vincent Lemonnier's Substack reading (row 6; status=clear, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ι",
+    "certainty": "sure",
+    "box_yx": [
+      3419,
+      1156,
+      3749,
+      1324
+    ],
+    "line": 6,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "Vincent Lemonnier (verified by David de Meij)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Independently verifies Vincent Lemonnier's Substack reading (row 6; status=clear, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν",
+    "certainty": "sure",
+    "box_yx": [
+      3388,
+      1374,
+      3733,
+      1773
+    ],
+    "line": 6,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "Vincent Lemonnier (verified by David de Meij)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Independently verifies Vincent Lemonnier's Substack reading (row 6; status=clear, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ο",
+    "certainty": "sure",
+    "box_yx": [
+      3406,
+      1784,
+      3933,
+      2149
+    ],
+    "line": 6,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Υ",
+    "certainty": "sure",
+    "box_yx": [
+      3394,
+      2143,
+      3918,
+      2504
+    ],
+    "line": 6,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ",
+    "certainty": "sure",
+    "box_yx": [
+      3419,
+      2490,
+      3874,
+      2889
+    ],
+    "line": 6,
+    "position_in_line": 8,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      3458,
+      2811,
+      3794,
+      3147
+    ],
+    "line": 6,
+    "position_in_line": 9,
+    "pixel_um": 9.362,
+    "read_by": "Vincent Lemonnier (verified by David de Meij)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Independently verifies Vincent Lemonnier's Substack reading (row 6; status=clear, traced on reader_v3)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      3472,
+      3138,
+      3850,
+      3461
+    ],
+    "line": 6,
+    "position_in_line": 10,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Π",
+    "certainty": "sure",
+    "box_yx": [
+      3864,
+      379,
+      4255,
+      829
+    ],
+    "line": 7,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      3926,
+      1042,
+      4334,
+      1339
+    ],
+    "line": 7,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Θ",
+    "certainty": "sure",
+    "box_yx": [
+      3972,
+      1330,
+      4392,
+      1688
+    ],
+    "line": 7,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ω",
+    "certainty": "sure",
+    "box_yx": [
+      4037,
+      1682,
+      4385,
+      2120
+    ],
+    "line": 7,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν",
+    "certainty": "sure",
+    "box_yx": [
+      4029,
+      2086,
+      4397,
+      2480
+    ],
+    "line": 7,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      4048,
+      2473,
+      4431,
+      2842
+    ],
+    "line": 7,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ι",
+    "certainty": "sure",
+    "box_yx": [
+      4099,
+      2847,
+      4453,
+      3122
+    ],
+    "line": 7,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "Brian Koenders (Vesuvius Papyrology Team)",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Confirmed First Letter (2026-11-24, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ε̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      4383,
+      568,
+      4851,
+      859
+    ],
+    "line": 8,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν",
+    "certainty": "sure",
+    "box_yx": [
+      4488,
+      854,
+      4825,
+      1276
+    ],
+    "line": 8,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α",
+    "certainty": "sure",
+    "box_yx": [
+      4545,
+      1288,
+      4865,
+      1624
+    ],
+    "line": 8,
+    "position_in_line": 3,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Σ̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      4521,
+      1647,
+      4926,
+      2005
+    ],
+    "line": 8,
+    "position_in_line": 4,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ο",
+    "certainty": "sure",
+    "box_yx": [
+      4540,
+      1987,
+      4896,
+      2304
+    ],
+    "line": 8,
+    "position_in_line": 5,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Υ",
+    "certainty": "sure",
+    "box_yx": [
+      4591,
+      2272,
+      4974,
+      2619
+    ],
+    "line": 8,
+    "position_in_line": 6,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Κ",
+    "certainty": "sure",
+    "box_yx": [
+      4593,
+      2602,
+      4925,
+      2939
+    ],
+    "line": 8,
+    "position_in_line": 7,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_soft)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Α̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      4595,
+      2911,
+      5033,
+      3385
+    ],
+    "line": 8,
+    "position_in_line": 8,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=possible, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ο",
+    "certainty": "sure",
+    "box_yx": [
+      5060,
+      481,
+      5339,
+      743
+    ],
+    "line": 9,
+    "position_in_line": 1,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=clear, traced on studio_parent)"
+  },
+  {
+    "canvas": "pherc0846b-koenders-b03-wsmv3",
+    "zone": "pherc0846b_wsmv3_hand",
+    "letter": "Ν̣",
+    "certainty": "uncertain",
+    "box_yx": [
+      5097,
+      951,
+      5363,
+      1338
+    ],
+    "line": 9,
+    "position_in_line": 2,
+    "pixel_um": 9.362,
+    "read_by": "David de Meij",
+    "read_date": "2026-12-21",
+    "source_url": "https://github.com/daviddemeij/pherc0846b-wsmv3-herculabels",
+    "licence": "CC BY-NC 4.0",
+    "note": "Preliminary reading awaiting papyrologist review (status=probable, traced on studio_parent)"
+  }
+]
