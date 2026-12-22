@@ -46,5 +46,5 @@ Two full pure-CT WSM v3 surfaces on `PHerc0846B` (`20250804142305-9.362um-1.2m-1
 
 - Data licence: **CC BY-NC 4.0** (matching the Vesuvius Challenge open data licence).
 - Surfaces: pure-CT WSM v3 (zero ink guidance; `PHerc0846B` is not a Grand Prize scroll).
-- Hand traces drawn over public maps of Studio (`karansaptarshi/vesuvius-studio-multiscroll-cpt`: `parent.safetensors` SHA-256 `ec1f239a…`, `soft.safetensors` SHA-256 `96b32628…`), Reader v3 (`domenicor046/reader-v3`, SHA-256 `ea405417…`), and Reader v4 (SHA-256 `d3bf96b9…`). Note: `13` `g161_v2` annotations record `seen_with.model="consensus_all4"` (25% weight TRACE v3B alongside Studio soft, Reader v3, Reader v4) in the review UI; the included `reading.png` on `g161_v2` is the 3-model prize-clean `consensus_clean_mean`.
+- Hand traces drawn over public maps of Studio (`karansaptarshi/vesuvius-studio-multiscroll-cpt`: `parent.safetensors` SHA-256 `ec1f239a…`, `soft.safetensors` SHA-256 `96b32628…`), Reader v3 (`domenicor046/reader-v3`, SHA-256 `ea405417…`), and Reader v4 (SHA-256 `d3bf96b9…`).
 - Catalogue zone entry updated via PR to [`dreamskid/herculabels`](https://github.com/dreamskid/herculabels).
