@@ -1,0 +1,639 @@
+{
+ "overview_png": "overview.png",
+ "overview_step_canvas_px": 6,
+ "zones": [
+  {
+   "layers": {
+    "ct": "zone_01_ct.png",
+    "ink": "zone_01_ink.png",
+    "vouched_blank": "zone_01_blank.png",
+    "depths": {
+     "-6": "zone_01_ct_d-6.png",
+     "-4": "zone_01_ct_d-4.png",
+     "-2": "zone_01_ct_d-2.png",
+     "+0": "zone_01_ct_d+0.png",
+     "+2": "zone_01_ct_d+2.png",
+     "+4": "zone_01_ct_d+4.png",
+     "+6": "zone_01_ct_d+6.png"
+    }
+   },
+   "shape": [
+    408,
+    904
+   ],
+   "box_canvas_yx": [
+    300,
+    2020,
+    708,
+    2924
+   ],
+   "step_canvas_px": 1,
+   "ct_level": 0,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 109.45520782470703,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 102.4761962890625,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 110.90251159667969,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 124.61445617675781,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 120.86640930175781,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 115.54007720947266,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 108.52555084228516,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 47512,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 47788,
+   "cut_png": "zone_01_cut.png",
+   "cut_axis": "x",
+   "cut_at_voxel_zyx": [
+    8111,
+    3191,
+    3842
+   ],
+   "cut_through_canvas_yx": [
+    528,
+    2597
+   ],
+   "rows_cols": [
+    "z",
+    "y"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9860885300738406,
+   "yellow": "+normal of the surface (offset > 0)"
+  },
+  {
+   "layers": {
+    "ct": "zone_02_ct.png",
+    "ink": "zone_02_ink.png",
+    "vouched_blank": "zone_02_blank.png",
+    "depths": {
+     "-6": "zone_02_ct_d-6.png",
+     "-4": "zone_02_ct_d-4.png",
+     "-2": "zone_02_ct_d-2.png",
+     "+0": "zone_02_ct_d+0.png",
+     "+2": "zone_02_ct_d+2.png",
+     "+4": "zone_02_ct_d+4.png",
+     "+6": "zone_02_ct_d+6.png"
+    }
+   },
+   "shape": [
+    1344,
+    1168
+   ],
+   "box_canvas_yx": [
+    716,
+    1932,
+    3404,
+    4268
+   ],
+   "step_canvas_px": 2,
+   "ct_level": 1,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 115.55431365966797,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 110.01128387451172,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 111.81938171386719,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 125.71761322021484,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 126.94495391845703,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 118.38770294189453,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 115.96484375,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 155087,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 598509,
+   "cut_png": "zone_02_cut.png",
+   "cut_axis": "z",
+   "cut_at_voxel_zyx": [
+    7754,
+    3268,
+    3821
+   ],
+   "cut_through_canvas_yx": [
+    935,
+    2633
+   ],
+   "rows_cols": [
+    "y",
+    "x"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9946548082900438,
+   "yellow": "+normal of the surface (offset > 0)"
+  },
+  {
+   "layers": {
+    "ct": "zone_03_ct.png",
+    "ink": "zone_03_ink.png",
+    "vouched_blank": "zone_03_blank.png",
+    "depths": {
+     "-6": "zone_03_ct_d-6.png",
+     "-4": "zone_03_ct_d-4.png",
+     "-2": "zone_03_ct_d-2.png",
+     "+0": "zone_03_ct_d+0.png",
+     "+2": "zone_03_ct_d+2.png",
+     "+4": "zone_03_ct_d+4.png",
+     "+6": "zone_03_ct_d+6.png"
+    }
+   },
+   "shape": [
+    1024,
+    1432
+   ],
+   "box_canvas_yx": [
+    3436,
+    1668,
+    5484,
+    4532
+   ],
+   "step_canvas_px": 2,
+   "ct_level": 1,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 115.29531860351562,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 110.07119750976562,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 114.36971282958984,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 124.19623565673828,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 120.86027526855469,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 112.73493957519531,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 111.61943817138672,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 138465,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 534885,
+   "cut_png": "zone_03_cut.png",
+   "cut_axis": "x",
+   "cut_at_voxel_zyx": [
+    4076,
+    3870,
+    2833
+   ],
+   "cut_through_canvas_yx": [
+    4675,
+    3822
+   ],
+   "rows_cols": [
+    "z",
+    "y"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9186760070508001,
+   "yellow": "+normal of the surface (offset > 0)"
+  },
+  {
+   "layers": {
+    "ct": "zone_04_ct.png",
+    "ink": "zone_04_ink.png",
+    "vouched_blank": "zone_04_blank.png",
+    "depths": {
+     "-6": "zone_04_ct_d-6.png",
+     "-4": "zone_04_ct_d-4.png",
+     "-2": "zone_04_ct_d-2.png",
+     "+0": "zone_04_ct_d+0.png",
+     "+2": "zone_04_ct_d+2.png",
+     "+4": "zone_04_ct_d+4.png",
+     "+6": "zone_04_ct_d+6.png"
+    }
+   },
+   "shape": [
+    496,
+    1600
+   ],
+   "box_canvas_yx": [
+    5572,
+    2764,
+    6068,
+    4364
+   ],
+   "step_canvas_px": 1,
+   "ct_level": 0,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 118.80687713623047,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 114.36653137207031,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 119.22272491455078,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 125.47591400146484,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 118.75045013427734,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 112.72700500488281,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 113.09086608886719,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 91466,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 91466,
+   "cut_png": "zone_04_cut.png",
+   "cut_axis": "z",
+   "cut_at_voxel_zyx": [
+    3102,
+    4013,
+    3471
+   ],
+   "cut_through_canvas_yx": [
+    5741,
+    3224
+   ],
+   "rows_cols": [
+    "y",
+    "x"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9999607817038865,
+   "yellow": "+normal of the surface (offset > 0)"
+  },
+  {
+   "layers": {
+    "ct": "zone_05_ct.png",
+    "ink": "zone_05_ink.png",
+    "vouched_blank": "zone_05_blank.png",
+    "depths": {
+     "-6": "zone_05_ct_d-6.png",
+     "-4": "zone_05_ct_d-4.png",
+     "-2": "zone_05_ct_d-2.png",
+     "+0": "zone_05_ct_d+0.png",
+     "+2": "zone_05_ct_d+2.png",
+     "+4": "zone_05_ct_d+4.png",
+     "+6": "zone_05_ct_d+6.png"
+    }
+   },
+   "shape": [
+    408,
+    392
+   ],
+   "box_canvas_yx": [
+    5612,
+    1668,
+    6020,
+    2060
+   ],
+   "step_canvas_px": 1,
+   "ct_level": 0,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 122.0140380859375,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 124.40482330322266,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 134.561767578125,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 132.17848205566406,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 125.88995361328125,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 122.43511199951172,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 119.73384857177734,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 25290,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 25290,
+   "cut_png": "zone_05_cut.png",
+   "cut_axis": "z",
+   "cut_at_voxel_zyx": [
+    2852,
+    3360,
+    4690
+   ],
+   "cut_through_canvas_yx": [
+    5934,
+    1800
+   ],
+   "rows_cols": [
+    "y",
+    "x"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9971138448582605,
+   "yellow": "+normal of the surface (offset > 0)"
+  },
+  {
+   "layers": {
+    "ct": "zone_06_ct.png",
+    "ink": "zone_06_ink.png",
+    "vouched_blank": "zone_06_blank.png",
+    "depths": {
+     "-6": "zone_06_ct_d-6.png",
+     "-4": "zone_06_ct_d-4.png",
+     "-2": "zone_06_ct_d-2.png",
+     "+0": "zone_06_ct_d+0.png",
+     "+2": "zone_06_ct_d+2.png",
+     "+4": "zone_06_ct_d+4.png",
+     "+6": "zone_06_ct_d+6.png"
+    }
+   },
+   "shape": [
+    416,
+    400
+   ],
+   "box_canvas_yx": [
+    6116,
+    3172,
+    6532,
+    3572
+   ],
+   "step_canvas_px": 1,
+   "ct_level": 0,
+   "ct_mean_of_offsets_vx": [
+    -2,
+    0,
+    2
+   ],
+   "depth": {
+    "planes": [
+     {
+      "offset_vx": -6,
+      "ink_mean": 113.14973449707031,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -4,
+      "ink_mean": 105.61027526855469,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": -2,
+      "ink_mean": 122.52885437011719,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 0,
+      "ink_mean": 123.4284896850586,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 2,
+      "ink_mean": 106.87403869628906,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 4,
+      "ink_mean": 101.72272491455078,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     },
+     {
+      "offset_vx": 6,
+      "ink_mean": 104.52377319335938,
+      "blank_mean": null,
+      "ink_minus_blank": null
+     }
+    ],
+    "ink_depth_vx": null,
+    "ink_px": 20276,
+    "blank_px": 0,
+    "guard_px": 6,
+    "normal": "offset > 0 is along the surface normal of surface.normals (the yellow line of the cut)"
+   },
+   "ink_px": 20276,
+   "cut_png": "zone_06_cut.png",
+   "cut_axis": "x",
+   "cut_at_voxel_zyx": [
+    2556,
+    4361,
+    3333
+   ],
+   "cut_through_canvas_yx": [
+    6403,
+    3478
+   ],
+   "rows_cols": [
+    "z",
+    "y"
+   ],
+   "half_voxels": 160,
+   "zoom": 2,
+   "normal_in_plane": 0.9999228049322192,
+   "yellow": "+normal of the surface (offset > 0)"
+  }
+ ],
+ "depth_level": 0,
+ "zone": "pherc0846b_wsmv3_hand",
+ "canvas": "pherc0846b-koenders-g161-v2",
+ "scroll": "PHerc0846B",
+ "mirrored_for_display": false,
+ "flipped_top_bottom_for_display": false,
+ "ink_px": 1318214,
+ "vouched_px": 1318214,
+ "seconds": 165.4
+}
